@@ -15,17 +15,17 @@
 
 ---
 
-## Account & Pipeline Analytics (Last 60 Days: 10/10/2026 – 12/09/2026)
+## Account & Pipeline Analytics (Last 60 Days: 10/22/2026 – 12/21/2026)
 
 | Metric | Value | Notes |
 | :--- | :--- | :--- |
 | **Pinterest Profile** | **Sajni** (`@sajneee`) | Indian Gen-Z Fashion, Nails, Office & Ethnic Inspo |
-| **Monthly Views** | **134.5k+** | Growing daily via 12-Pin mixed-category scheduling |
-| **Total Pin Assets Hosted** | **115** | `1536×2752` styled JPEGs hosted on GitHub Pages (`sajni-site`) |
-| **60-Day Impressions** | **162.55k** | Scaling toward **500k+ by Jan 1, 2027** |
-| **Engagements & Saves** | **6.49k** engagements / **654** saves | **0.40% save rate** |
-| **Outbound Clicks** | **39** | **120.12k** total audience • **4.31k** engaged audience |
-| **Device Impressions Split** | **127,187** Mobile (78.2%) • **28,854** Desktop (17.8%) • **6,510** Tablet (4.0%) | Mobile-first vertical `9:16` framing & frontloaded SEO hooks |
+| **Monthly Views** | **155.14k** total audience | Growing daily via 12-Pin mixed-category scheduling |
+| **Total Pin Assets Hosted** | **235** | `1536×2752` styled JPEGs hosted on GitHub Pages (`sajni-site`) |
+| **60-Day Impressions** | **212.49k** | Scaling toward **500k+ by Jan 1, 2027** |
+| **Engagements & Saves** | **9.45k** engagements / **856** saves | **0.40% save rate** |
+| **Outbound Clicks** | **53** | **155.14k** total audience • **6.57k** engaged audience |
+| **Device Impressions Split** | **170,187** Mobile (80.1%) • **34,130** Desktop (16.1%) • **8,170** Tablet (3.8%) | Mobile-first vertical `9:16` framing & frontloaded SEO hooks |
 | **Active Posting Cadence** | **12 Pins / day** | Staggered **6:00 AM – 11:30 PM IST** (6 products × 2 distinct poses) |
 
 ---
@@ -46,7 +46,7 @@ Every daily batch (**12 Pins/day**) rotates across **6 distinct Amazon India pro
 1. **Press-On Nails** *(Solo-hand close-ups on knit/denim/ceramic dish)*
 2. **Office Workwear** *(Blazers, satin shirts, wide-leg pleated trousers & pointed heels — mirror selfies)*
 3. **Winter College Wear** *(Oversized sweatshirts, knit cardigans & turtlenecks — mirror/gym/casual)*
-4. **Ethnic & Festive Wear** *(Short kurtis, Anarkali & Farshi salwar suits — outdoor corner wall + white handbag + mojaris)*
+4. **Ethnic & Festive Wear** *(Short kurtis, Anarkali & Farshi salwar suits — outdoor corner wall + sunglasses + matching tote bag + mojaris)*
 5. **Party & Date Night** *(Sequin bodycon & puff-sleeve maxi dresses — mirror selfies)*
 6. **Zero-Sizing Accessories** *(Crossbody crescent bags, baguette bags, gold hoops, pendant necklaces & claw clips)*
 
